@@ -1,0 +1,109 @@
+=== bannerSoMattributes.adoc
+
+- - -
+_2020-04-08 10:10 attribute list
+
+FROM bannerSchema.adoc
+
+body
+
+addRequest
+
+  executionMode: ?
+  requestID: ?
+  returnData: ?
+  targetID: ?
+
+  psoID
+    ID: ALPHA
+    targetID: ?
+    containerID/
+
+  containerID
+    ID: ?
+    targetID: ?
+    containerID/
+
+data:
+
+UDCIdentity
+UDCIdentifier: E286607965E09B09BC1183030991013099
+
+PersonIdentity
+  PUBLISHER_NAME: Banner
+  action: UPDATE
+
+  PersonName
+    FormattedName: given family
+    GivenName
+    FamilyName
+    Affix type:formOfAddress: Mr.
+    Affix type:qualification: Sr.
+
+  Gender: Mmmm
+
+  Birthdate
+    BirthDay: 1
+    BirthMonth: 1
+    BirthYear: 1997
+
+PersonIdentity/
+
+InstitutionalRoles
+
+  institutionalrole
+    role: UGRAD
+    context: INTCOMP
+  institutionalrole/
+
+    institutionalrole
+      role: INTACCEPT
+      context: INTCOMP
+    institutionalrole/
+
+Institutional Roles/
+
+Extension
+
+  Attribute
+    name: CWID
+    value: 1075463499
+
+  Attribute
+    name: PIDM
+    value: 44396499
+
+  Attribute
+    name: PIDM
+    value: 44396499
+
+  Attribute
+    name: APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
+    value: CC|2015-07-28 14:32:49|202080|UG|1
+
+  Attribute
+    name: GOBTPAC_USER
+    value: GLEE
+
+  Attribute
+    name: GOBTPAC_USER
+    value: GLEE
+
+Extension/
+
+UDCIdentity/
+
+data/
+
+capabilityData
+  capabilityURI: ?
+  mustUnderstand: ?
+
+addRequest/
+
+body/
+
+
+
+- - -
+_2020-04-08 10:10 references and links_

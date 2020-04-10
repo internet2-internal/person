@@ -1,0 +1,4 @@
+Current Issues
+--------------
+- Create db schema to carry Banner person instances
+- Choose approach for ConnID connector that inputs person JSON and provisions to LDAP
