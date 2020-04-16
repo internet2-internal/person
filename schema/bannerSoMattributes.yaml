@@ -57,7 +57,7 @@ addRequest:
 
        - Attribute:
            name: APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
-           value: CC|2015-07-28 14:32:49|202080|UG|1
+           value: IE|2015-07-28 14:33:39|202080|UG|1
            
        - Attribute:
            name: APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
