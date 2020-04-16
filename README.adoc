@@ -7,7 +7,7 @@
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
 
-[NOTE]
+[INFO]
 ====
 Revision: {Revision} +
 {Date} +
