@@ -23,10 +23,11 @@ SOR-Registry Core Person Schema link:https://spaces.at.internet2.edu/display/cif
 
 ==== Colorado School of Mines Banner-derived Person Schema and examples
 
-Example Banner Person Data Example in SPML link:schema/bannerSoMschema.adoc[(adoc)] +
-Example Banner Person Data Example simplified link:schema/bannerSoMattributes.adoc[(adoc)] +
-Example Banner Person Data Example in yaml link:schema/bannerSoMattributes.yaml[(yaml)] +
-Example Banner Person Data Example in json link:schema/bannerSoMattributes.json[(json)] +
+Banner Person Data Example in SPML link:schema/bannerSoMschema.adoc[(adoc)] +
+Banner Person Data Example simplified link:schema/bannerSoMattributes.adoc[(adoc)] +
+Banner Person Data Example in yaml link:schema/bannerSoMattributes.yaml[(yaml)] +
+Banner Person Data Example in json link:schema/bannerSoMattributes.json[(json)] +
+Banner Person Data Example as an SQL database view link:https://github.internet2.edu/api-schema/person +
 Derived JSON Schema for Banner Person Instances link:schema/bannerSoMjsonSchema.json[(json)]
 
 ==== References link:references.adoc[(adoc)]
