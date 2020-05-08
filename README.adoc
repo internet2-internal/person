@@ -30,6 +30,9 @@ Banner Person Data Example in json link:schema/bannerSoMattributes.json[(json)] 
 Banner Person Data Example as an SQL database view link:https://drive.google.com/file/d/1OVunUG2c8SKdmK3O4KaHBLTVDZa0VrU_/view?usp=sharing[(pdf)] +
 Derived JSON Schema for Banner Person Instances link:schema/bannerSoMjsonSchema.json[(json)]
 
+link:schema/bannerSoMconnector.xml[SoM Banner Connector Draft]
+ConnID Database Table connector link:https://github.com/Evolveum/midpoint-samples/blob/master/samples/resources/databasetable/localhost-dbtable-advanced-sync.xml[example]
+
 ==== References link:references.adoc[(adoc)]
 
 ==== Issues link:issues.adoc[(adoc)]
