@@ -1,72 +1,58 @@
 addRequest:
-   executionMode: x
-   requestID: x
-   returnData: x
-   targetID: x
+  executionMode: x
+  requestID: x
+  returnData: x
+  targetID: x
+  psoID:
+    ID: ALPHA
+    targetID: x
+    psoContainerID: null
+  containerID:
+    ID: x
+    targetID: x
+  data:
+    UDCIdentity:
+      UDCIdentifier: E286607965E09B09BC1183030991013099
+    PersonIdentity:
+      PUBLISHER_NAME: Banner
+      action: UPDATE
+      PersonName:
+        FormattedName: given family
+        GivenName: x
+        FamilyName: x
+        Affix typeFormOfAddress: Mr.
+        Affix typeQualification: Sr.
+      Gender: M
+      Birthdate:
+        BirthDay: 1
+        BirthMonth: 1
+        BirthYear: 1997
+    InstitutionalRoles:
+      - institutionalrole:
+          role: UGRAD
+          context: INTCOMP
+      - institutionalrole: null
+        role: INTACCEPT
+        context: INTCOMP
+    Extension:
+      - Attribute:
+          name: CWID
+          value: 1075463499
+      - Attribute:
+          name: PIDM
+          value: 44396499
+      - Attribute:
+          name: >-
+            APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
+          value: 'IE|2015-07-28 14:33:39|202080|UG|1'
+      - Attribute:
+          name: >-
+            APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
+          value: 'CC|2015-07-28 14:32:49|202080|UG|1'
+      - Attribute:
+          name: GOBTPAC_USER
+          value: GLEE
+  capabilityData:
+    capabilityURI: x
+    mustUnderstand: x
 
-   psoID:
-     ID: ALPHA
-     targetID: x
-     psoContainerID: NULL
-
-   containerID:
-     ID: x
-     targetID: x
-
-   data:
-
-     UDCIdentity:
-       UDCIdentifier: E286607965E09B09BC1183030991013099
-
-     PersonIdentity:
-       PUBLISHER_NAME: Banner
-       action: UPDATE
-
-       PersonName:
-         FormattedName: given family
-         GivenName: x
-         FamilyName: x
-         Affix typeFormOfAddress: Mr.
-         Affix typeQualification: Sr.
-
-       Gender: M
-
-       Birthdate:
-         BirthDay: 1
-         BirthMonth: 1
-         BirthYear: 1997
-
-     InstitutionalRoles:
-
-       - institutionalrole:
-           role: UGRAD
-           context: INTCOMP
-       - institutionalrole:
-           role: INTACCEPT
-           context: INTCOMP
-
-     Extension:
-
-       - Attribute:
-           name: CWID
-           value: 1075463499
-
-       - Attribute:
-           name: PIDM
-           value: 44396499
-
-       - Attribute:
-           name: APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
-           value: IE|2015-07-28 14:33:39|202080|UG|1
-           
-       - Attribute:
-           name: APDC_CODE||'|'||APDC_DATE||'|'||TERM_CODE_ENTRY||'|'||LEVL_CODE||'|'||APPL_NO
-           value: CC|2015-07-28 14:32:49|202080|UG|1
-
-       - Attribute:
-           name: GOBTPAC_USER
-           value: GLEE
-
-   capabilityData:
-     capabilityURI: x
-     mustUnderstand: x
