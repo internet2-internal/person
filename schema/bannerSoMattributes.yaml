@@ -42,8 +42,8 @@ addRequest:
            role: UGRAD
            context: INTCOMP
        - institutionalrole:
-         role: INTACCEPT
-         context: INTCOMP
+           role: INTACCEPT
+           context: INTCOMP
 
      Extension:
 
