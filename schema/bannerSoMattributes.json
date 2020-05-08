@@ -39,12 +39,13 @@
           "institutionalrole": {
             "role": "UGRAD",
             "context": "INTCOMP"
-          }
-        },
+            }
+         },
         {
-          "institutionalrole": null,
+          "institutionalrole": {
           "role": "INTACCEPT",
           "context": "INTCOMP"
+          }
         }
       ],
       "Extension": [
