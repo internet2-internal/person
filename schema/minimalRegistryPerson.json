@@ -45,9 +45,8 @@
 
         "subjId": {
             "type": "string",
-            "description": "Preferred personal pronoun"
+            "description": "corresponds to SAML subject-id or pairwise-id and OAuth2 subject attribute"
             },
-
         "dateOfBirth": {
             "type": "string",
             "description": "Date of birth, string representtion of dateOfBirth in Core Attribute Specification"
