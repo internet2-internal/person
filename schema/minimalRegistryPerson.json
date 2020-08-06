@@ -51,7 +51,7 @@
         "ePPN": {
             "type": "string",
             "description": "eduPersonPrincipalName, but only trustworthy for sites that do NOT reassign ePPNs once they have been assigned to some other person"
-            }
+            },
         
         "dateOfBirth": {
             "type": "string",
