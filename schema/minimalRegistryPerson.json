@@ -1,6 +1,6 @@
 {"title": "Minimal Registry Person Schema from Internet2 T&I",
 "$schema": "http://json-schema.org/draft-07/schema#",
-"description": "Minimal Registry Person Schema from Internet2 T&I",
+"description": "Minimal Registry Person Schema from Internet2 T&I (2020-08-17)",
 "type": "object",
 
 "properties": {
@@ -8,51 +8,25 @@
         "name": {
             "type": "object",
             "properties": {
-                "familyName": {"type": "string"},
-                "givenName": {"type": "string"},
-                "middleName": {"type": "string"},
-                "nameType": {"type": "string"}
+                "family": {"type": "string"},
+                "given": {"type": "string"},
+                "middle": {"type": "string"},
+                "type": {"type": "string"}
             }
         },
-
-        "logonId": {
-            "type": "string",
-            "description": "same as identifier/network in Core Attribute Specification. Mapped to target system ID, (__NAME__, in ConnID)"
-        },
-
-        "iamId": {
-            "type": "string",
-            "description": "same as identifier/enterprise in Core Attribute Specification; created on inbound mapping(?)"
-        },
-
-        "priorId": {
-            "type": "array",
-            "items": {
-                "type": "string"
-            }
-        },
-
-        "sorId": {
+        
+        "identifier": {
             "type": "array",
             "items": {
                 "type": "object",
-                "properties": {
-                    "source": {"type": "string"},
-                    "id": {"type": "string"}
-                }
-              }
-            },
-
-        "subjId": {
-            "type": "string",
-            "description": "corresponds to SAML subject-id or pairwise-id and OAuth2 subject attribute"
-            },
-        
-        "ePPN": {
-            "type": "string",
-            "description": "eduPersonPrincipalName, but only trustworthy for sites that do NOT reassign ePPNs once they have been assigned to some other person"
-            },
-        
+                "properties":   
+                    "value": {"type": "string"}, 
+                    "type": {"type": "string"},
+                    "description": {"type": "string"}                
+                   }
+            }
+        },
+       
         "dateOfBirth": {
             "type": "string",
             "description": "Date of birth, string representtion of dateOfBirth in Core Attribute Specification"
@@ -63,19 +37,21 @@
             "items": {
                 "type": "object",
                 "properties": {
-                    "emailAddress": {"type": "string"},
-                    "emailType": {"type": "string"}                    }
+                    "address": {"type": "string"},
+                    "type": {"type": "string"},                    }
+                    "verified": {"type": "string"}
             }
         },
 
-        "phone": {
+        "telephoneNumber": {
             "type": "array",
             "description": "same as telephoneNumber in Core Attribute Specification",
             "items": {
                 "type": "object",
                 "properties": {
-                    "phoneNumber": {"type": "string"},
-                    "phoneType": {"type": "string"}
+                    "number": {"type": "string"},
+                    "type": {"type": "string"},
+                    "verified": {"type": "string"}
                 }
             }
         },
