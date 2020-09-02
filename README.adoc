@@ -24,7 +24,7 @@ TAP Core Person Information Model
 
 Draft Minimal Registry Person Schema from InCommon Trusted Access Platform 
 
-* link:schema/minimalRegistryPerson.json[(json)]
+* link:schema/minimalRegistryPerson.json[JSON Profile]
 
 
 
