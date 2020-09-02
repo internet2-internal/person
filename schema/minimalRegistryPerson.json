@@ -19,7 +19,7 @@
             "type": "array",
             "items": {
                 "type": "object",
-                "properties":   
+                "properties":  {
                     "value": {"type": "string"}, 
                     "type": {"type": "string"},
                     "description": {"type": "string"}                
