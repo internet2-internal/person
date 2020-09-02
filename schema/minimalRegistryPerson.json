@@ -55,11 +55,5 @@
                     "verified": {"type": "string"}
                 }
             }
-        },
-
-        "personalPronoun": {
-          "type": "string",
-          "description": "Preferred personal pronoun"
-          }
         }
   }
