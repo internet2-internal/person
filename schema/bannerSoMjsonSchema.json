@@ -2,8 +2,8 @@
     "$schema": "http://json-schema.org/draft-07/schema",
     "$id": "http://id.internet2.edu/schema",
     "type": "object",
-    "title": "Minimal Registry Person Schema",
-    "description": "Full representation of the Minimal Registry Person Schema in JSON",
+    "title": "Banner Person Schema",
+    "description": "Full representation of the Banner Registry Person from TAP Person Schema with SoM extensions in JSON",
     "default": {},
     "additionalProperties": true,
     "required": [
@@ -803,4 +803,3 @@
         }
     }
 }
-
