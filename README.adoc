@@ -21,8 +21,9 @@ TAP Core Person Information Model
 * link:https://github.internet2.edu/internet2/core-schema/blob/draft/core-schema.adoc[Authoritative Version]
 * link:https://docs.google.com/spreadsheets/d/10u3p8cIZnH_C9xN4DjmETT5aHj6_bC_WvUIEQW-pO5w[Spreadsheet]
 * link:https://spaces.at.internet2.edu/display/cifer/SOR-Registry+Core+Schema+Specification[EarlyDraft]
+* link:https://docs.google.com/spreadsheets/d/10u3p8cIZnH_C9xN4DjmETT5aHj6_bC_WvUIEQW-pO5w/edit?usp=sharing[Spreadsheet]
 
-Draft Minimal Registry Person Schema from InCommon Trusted Access Platform 
+Draft Minimal Registry Person Schema from InCommon Trusted Access Platform
 
 * link:schema/minimalRegistryPerson.json[Minimal Registry Person, JSON Representation]
 
@@ -43,5 +44,3 @@ ConnID Database Table connector link:https://github.com/Evolveum/midpoint-sample
 ==== References link:references.adoc[(adoc)]
 
 ==== Issues link:issues.adoc[(adoc)]
-
-
