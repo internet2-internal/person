@@ -1,8 +1,8 @@
 = Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
-:Date:      2020-09-02
-:Revision:  08
+:Date:      2020-10-28
+:Revision:  09
 :SelfLink:  https://github.internet2.edu/api-schema/person
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
