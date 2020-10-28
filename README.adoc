@@ -18,7 +18,7 @@ Editor: {Editor}, {Email}
 
 TAP Core Person Information Model
 
-* link:https://github.internet2.edu/internet2/core-schema/blob/draft/core-schema.adoc[Authoritative Version]
+* link:https://github.internet2.edu/internet2/core-schema/blob/master/tap-core-person-schema.adoc[Authoritative Version]
 * link:https://docs.google.com/spreadsheets/d/10u3p8cIZnH_C9xN4DjmETT5aHj6_bC_WvUIEQW-pO5w[Spreadsheet]
 * link:https://spaces.at.internet2.edu/display/cifer/SOR-Registry+Core+Schema+Specification[EarlyDraft]
 
